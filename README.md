@@ -1,0 +1,1 @@
+# azure-entra-identity-policy-verification
